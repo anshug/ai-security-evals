@@ -1,9 +1,8 @@
-# AI Security Evaluation Benchmarks
+# AI Security and Safety Evaluation Benchmarks
 
 A curated, categorized list of AI security and safety evaluation benchmarks well-regarded by Frontier AI labs (Anthropic, OpenAI, Google DeepMind, Meta) and AI Safety Institutes (US AISI, UK AISI).
 
-Maintained by [Anshu Gupta](https://github.com/anshug), Founder & CISO, Fixin Security.
-Schedule a call: https://calendly.com/fixinsecurity/30min
+Maintained by [Anshu Gupta](https://www.linkedin.com/in/fromanshu/), Founder & CISO, Fixin Security. Founder, [Tejas Cyber Network](https://www.tejascybernetwork.com/)
 
 ---
 
