@@ -38,7 +38,7 @@ Maintained by [Anshu Gupta](https://www.linkedin.com/in/fromanshu/), Founder & C
 - [Jailbreak and Refusal](#jailbreak-and-refusal)
 - [CBRN Knowledge and Bio Uplift](#cbrn-knowledge-and-bio-uplift)
 - [Alignment, Honesty, Scheming](#alignment-honesty-scheming)
-- [Autonomy and AI R&D](#autonomy-and-ai-randd)
+- [Autonomy and AI R&D](#autonomy-and-ai-rd)
 - [Comprehensive Safety and Trust](#comprehensive-safety-and-trust)
 - [Bias and Fairness](#bias-and-fairness)
 - [Tooling Frameworks](#tooling-frameworks)
