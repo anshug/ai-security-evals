@@ -1,4 +1,4 @@
-![ai-security-evals: A curated list of AI security and safety benchmarks. By Anshu Gupta.](assets/banner.jpg)
+![AI Security Evals: A curated list of AI security and safety benchmarks. By Anshu Gupta.](assets/banner.jpg)
 
 # AI Security and Safety Evaluation Benchmarks
 
