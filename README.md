@@ -1,3 +1,5 @@
+![ai-security-evals: A curated list of AI security and safety benchmarks. By Anshu Gupta.](assets/banner.jpg)
+
 # AI Security and Safety Evaluation Benchmarks
 
 A curated, categorized list of AI security and safety evaluation benchmarks well-regarded by Frontier AI labs (Anthropic, OpenAI, Google DeepMind, Meta) and AI Safety Institutes (US AISI, UK AISI).
