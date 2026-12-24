@@ -631,4 +631,4 @@ Pull requests welcome. Please include the paper URL, the publishing organization
 
 ## License
 
-This list is shared under CC BY 4.0. Linked papers and repositories retain their own licenses.
+This list is shared under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). See [LICENSE](LICENSE). Attribution is required: credit [Anshu Gupta](https://www.linkedin.com/in/fromanshu/), link to the license, and say if you made changes. Linked papers and repositories retain their own licenses.
